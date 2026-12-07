@@ -11,8 +11,8 @@ jobs:
     strategy:
       matrix:
         os:
-          - macos-14
           - macos-15
+          - macos-26
           - ubuntu-24.04
           - ubuntu-24.04-arm
     runs-on: ${{ matrix.os }}
@@ -31,8 +31,6 @@ jobs:
       - run: brew test-bot --only-cleanup-before
 
       - run: brew test-bot --only-setup
-        env:
-          HOMEBREW_NO_SANDBOX_LINUX: ${{ runner.os == 'Linux' && '1' || '' }}
 
       - run: brew test-bot --only-tap-syntax
 
