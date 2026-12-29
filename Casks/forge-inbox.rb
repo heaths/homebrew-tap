@@ -1,6 +1,6 @@
 cask "forge-inbox" do
-  version "0.4.1"
-  sha256 "08e017e2c3078c9059cc1b4c9a41af2c5d82a776c6665fb456e62dd9013b28b8"
+  version "0.5.0"
+  sha256 "a9a59f56b6ff1bbf3ff67c3739fba615aab3448c43fe10494b7c8adb30081d13"
 
   url "https://github.com/heaths/forgeinbox/releases/download/v#{version}/ForgeInbox-#{version}.dmg"
   name "Forge Inbox"
